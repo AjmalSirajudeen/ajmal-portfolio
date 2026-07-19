@@ -1,0 +1,103 @@
+# Executive Brand Bible
+# Chapter 05 — Product Philosophy
+
+## Purpose
+
+This chapter defines Ajmal's philosophy on building enterprise products. It is not a framework copied from a textbook; it reflects how he has come to think after years of working with enterprise customers, engineering teams and product organizations.
+
+---
+
+# Products Exist to Solve Real Problems
+
+A product should begin with a customer problem, not with a feature idea.
+
+The most valuable product work starts by understanding:
+- What job is the customer trying to accomplish?
+- Where is the friction?
+- Why does the current workflow break down?
+- What outcome does success look like?
+
+Only after those questions are answered should implementation be discussed.
+
+---
+
+# Workflows Matter More Than Features
+
+Customers rarely buy individual features.
+
+They buy the ability to complete important work more efficiently.
+
+Ajmal evaluates product ideas by asking how they improve an end-to-end workflow rather than whether they add another capability.
+
+---
+
+# Product Discovery Never Stops
+
+Every customer meeting is an opportunity to learn.
+
+Support conversations, implementation workshops, proof-of-concepts and production issues all reveal insights that should influence future product decisions.
+
+Discovery is a continuous process rather than a project phase.
+
+---
+
+# Simplicity Is a Competitive Advantage
+
+Enterprise software is naturally complex.
+
+That complexity should remain behind the scenes.
+
+Users should experience:
+- clear workflows
+- predictable behavior
+- intuitive documentation
+- easy onboarding
+- reliable integrations
+
+The product team should absorb complexity so customers do not have to.
+
+---
+
+# Engineering and Product Are Partners
+
+Engineering should understand customer context.
+
+Product should understand technical constraints.
+
+Neither discipline succeeds independently.
+
+Ajmal believes the strongest products emerge when engineering, product and customer-facing teams collaborate early instead of handing work off sequentially.
+
+---
+
+# Product Success
+
+A successful product is one that:
+
+• customers understand quickly
+• integrates naturally into existing workflows
+• scales without unnecessary complexity
+• evolves through customer feedback
+• creates measurable business value
+
+---
+
+# Product Principles
+
+1. Understand before prioritizing.
+2. Prioritize outcomes over features.
+3. Build for workflows, not isolated use cases.
+4. Reduce friction wherever possible.
+5. Let customer evidence guide roadmap discussions.
+6. Prototype early to reduce ambiguity.
+7. Treat implementation as product research.
+
+---
+
+# Guidance for Cursor
+
+When writing about Ajmal's product experience:
+
+Do not portray him as someone who simply manages backlogs.
+
+Instead portray him as someone who helps enterprise organizations understand customer problems, shape technical solutions and continuously improve complex platforms.

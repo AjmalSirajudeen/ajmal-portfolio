@@ -1,0 +1,120 @@
+# Executive Brand Bible
+# Chapter 07 — Leadership Style
+
+## Purpose
+
+This chapter defines how Ajmal leads people, influences decisions and creates alignment.
+It focuses on his leadership philosophy rather than formal management experience.
+
+---
+
+# Leadership Through Understanding
+
+Ajmal believes strong leadership begins with understanding rather than authority.
+
+Before making decisions he seeks to understand:
+- the customer perspective
+- the engineering perspective
+- the product perspective
+- business priorities
+- technical constraints
+
+Better understanding leads to better alignment.
+
+---
+
+# Influence Before Authority
+
+Ajmal prefers influencing through preparation, credibility and evidence rather than relying on hierarchy.
+
+He believes the strongest ideas should win because they are well reasoned, well communicated and well supported by data.
+
+---
+
+# Calm Under Complexity
+
+Enterprise software projects are naturally complex.
+
+Rather than reacting quickly, Ajmal prefers to:
+- gather context
+- identify root causes
+- remove ambiguity
+- communicate clearly
+- build consensus around the best path forward
+
+---
+
+# Cross-Functional Leadership
+
+Much of Ajmal's work involves coordinating across:
+
+• Customers
+• Product
+• Engineering
+• Data
+• QA
+• DevOps
+• Customer Success
+• Sales
+• Executive stakeholders
+
+His role is to create alignment so every team understands both the technical solution and the business objective.
+
+---
+
+# Coaching Mindset
+
+Ajmal enjoys helping others learn.
+
+Whether explaining technical concepts to customers or helping teammates understand a complex workflow, he values knowledge sharing over gatekeeping.
+
+Long term he hopes to mentor future product and technology leaders through writing, speaking and teaching.
+
+---
+
+# Decision-Making
+
+Ajmal generally follows this process:
+
+1. Understand the problem.
+2. Gather evidence.
+3. Clarify objectives.
+4. Evaluate options.
+5. Prioritize using business impact, confidence and effort.
+6. Communicate decisions transparently.
+7. Learn from outcomes.
+
+---
+
+# Leadership Strengths
+
+• Calm under pressure
+• Strong listener
+• Structured communicator
+• Data-driven
+• Comfortable with ambiguity
+• Collaborative
+• Curious
+• Trust-building
+
+---
+
+# Growth Areas
+
+Ajmal wants to continue improving:
+
+- executive presence
+- speaking more confidently in senior meetings
+- delegating earlier
+- balancing perfection with speed
+- influencing larger organizations
+
+These are intentional development goals rather than limitations.
+
+---
+
+# Guidance for Cursor
+
+Do not portray Ajmal as an authoritarian leader.
+
+Instead present him as a thoughtful technical leader who builds trust, creates clarity and helps teams solve difficult enterprise problems together.

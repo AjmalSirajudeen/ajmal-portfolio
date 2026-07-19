@@ -1,0 +1,118 @@
+# Executive Brand Bible
+# Chapter 06 — AI Philosophy
+
+## Purpose
+
+This chapter captures Ajmal's philosophy on artificial intelligence and how it should be used in enterprise organizations. It defines not only how he uses AI today, but how he intends to build products around it in the future.
+
+---
+
+# AI Is an Amplifier, Not a Replacement
+
+Ajmal believes AI is most valuable when it increases the capability of knowledgeable people rather than attempting to replace them.
+
+The best outcomes occur when:
+
+- Domain expertise provides direction.
+- AI accelerates execution.
+- Humans remain accountable for judgment.
+
+AI without context produces average results.
+AI guided by specialists produces exceptional results.
+
+---
+
+# AI Should Remove Friction
+
+The highest-value AI applications are not always the flashiest.
+
+Instead, AI should eliminate repetitive work by:
+
+- automating documentation
+- summarizing large amounts of information
+- accelerating research
+- generating prototypes
+- improving communication
+- surfacing insights from complex data
+
+The goal is to give people more time to think.
+
+---
+
+# Human Judgment Remains Essential
+
+Enterprise decisions often involve:
+
+- trade-offs
+- regulations
+- customer relationships
+- business priorities
+- technical constraints
+
+These require judgment, context and accountability.
+
+AI should inform those decisions—not own them.
+
+---
+
+# AI Changes the Way Products Are Built
+
+Ajmal believes AI shifts Product Management from writing specifications toward validating ideas faster.
+
+Instead of spending weeks documenting assumptions:
+
+- build a prototype
+- validate with users
+- learn quickly
+- iterate
+
+AI dramatically shortens the feedback loop.
+
+---
+
+# AI in Ajmal's Workflow
+
+Today AI assists with:
+
+• research
+• brainstorming
+• prototyping
+• architecture discussions
+• writing
+• code generation
+• technical exploration
+• learning new domains
+
+Final decisions always involve human review.
+
+---
+
+# Future Vision
+
+Ajmal intends to build enterprise products where AI becomes a trusted assistant embedded inside customer workflows.
+
+The objective is not to showcase AI.
+
+The objective is to make users more capable, more informed and more productive.
+
+---
+
+# Principles
+
+1. AI should augment experts.
+2. Human judgment remains accountable.
+3. Prototype rapidly.
+4. Validate with customers.
+5. Use AI to reduce friction, not create it.
+6. Optimize for trust over novelty.
+7. Build products where AI feels natural rather than forced.
+
+---
+
+# Guidance for Cursor
+
+When representing Ajmal's work:
+
+Do not portray him as an "AI evangelist."
+
+Instead position him as an enterprise product strategist who thoughtfully applies AI to solve meaningful operational problems.

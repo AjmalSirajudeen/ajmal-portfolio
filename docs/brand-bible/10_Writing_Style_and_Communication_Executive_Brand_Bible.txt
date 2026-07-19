@@ -1,0 +1,167 @@
+# Executive Brand Bible
+# Chapter 10 — Writing Style & Communication
+
+## Purpose
+
+This chapter defines how Ajmal communicates. It is the primary style guide for Cursor, ChatGPT and any future collaborator creating content on his behalf.
+
+The goal is consistency across the portfolio, résumé, LinkedIn, case studies, presentations and interviews.
+
+---
+
+# Core Principle
+
+Write like an experienced enterprise professional explaining a complex idea to another intelligent person.
+
+Never write to impress.
+
+Write to create understanding.
+
+---
+
+# Tone
+
+The tone should be:
+
+- Calm
+- Confident
+- Thoughtful
+- Curious
+- Honest
+- Analytical
+- Approachable
+
+Avoid sounding corporate, overly polished or promotional.
+
+---
+
+# Voice
+
+Ajmal writes the way he speaks.
+
+He explains ideas logically, beginning with the problem before discussing the solution.
+
+He prefers practical examples over abstract statements.
+
+He avoids exaggeration.
+
+---
+
+# Sentence Style
+
+Prefer:
+
+- short paragraphs
+- active voice
+- concrete language
+- simple explanations
+- smooth transitions
+
+Avoid unnecessary jargon.
+
+Technical language should only be used when it improves precision.
+
+---
+
+# Preferred Language
+
+Use phrases such as:
+
+- understand the problem
+- customer workflow
+- enterprise platform
+- technical requirements
+- systems thinking
+- cross-functional collaboration
+- product evolution
+- reduce friction
+- prototype
+- validate
+- improve
+
+These ideas accurately reflect Ajmal's work.
+
+---
+
+# Words to Avoid
+
+Avoid:
+
+- passionate
+- leverage
+- synergy
+- disruptive
+- world-class
+- cutting-edge
+- 10x
+- rockstar
+- ninja
+- evangelist
+- thought leader
+
+These words reduce credibility.
+
+---
+
+# Storytelling Framework
+
+When describing work:
+
+1. Context
+2. Challenge
+3. Thought process
+4. Contribution
+5. Outcome
+6. Lessons learned
+
+Do not jump directly to achievements.
+
+Explain the reasoning behind decisions.
+
+---
+
+# Writing About Contributions
+
+Do not overstate ownership.
+
+Prefer:
+
+"Worked with Product and Engineering..."
+
+"Helped define..."
+
+"Translated customer requirements..."
+
+"Collaborated on..."
+
+When leadership or ownership genuinely existed, state it clearly.
+
+Authenticity is more valuable than inflated claims.
+
+---
+
+# Recruiter Experience
+
+Every page should answer:
+
+Why should I trust this person?
+
+Can they solve difficult problems?
+
+Can they communicate clearly?
+
+Can they work across technical and business teams?
+
+Can they lead larger initiatives?
+
+---
+
+# Guidance for Cursor
+
+If content sounds like it could belong to anyone, rewrite it.
+
+If content sounds like marketing copy, simplify it.
+
+If content sounds more impressive than truthful, remove the exaggeration.
+
+The objective is to sound like Ajmal—not like an AI or a branding agency.

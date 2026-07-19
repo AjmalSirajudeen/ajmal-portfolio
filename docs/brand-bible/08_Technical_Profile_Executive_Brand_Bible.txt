@@ -1,0 +1,153 @@
+# Executive Brand Bible
+# Chapter 08 — Technical Profile
+
+## Purpose
+
+This chapter defines Ajmal's technical profile and where he creates value within engineering organizations.
+
+It is intentionally not a résumé of technologies. Instead, it explains the level at which Ajmal operates and how he collaborates with technical teams.
+
+---
+
+# Executive Summary
+
+Ajmal is not a software engineer by title, but he is highly technical.
+
+He operates at the intersection of architecture, APIs, enterprise platforms, customer workflows and product strategy.
+
+His strength is understanding enough technical depth to make better product, customer and platform decisions while communicating effectively with engineering teams.
+
+---
+
+# Technical Identity
+
+Ajmal specializes in understanding complex enterprise software ecosystems.
+
+His work centers on:
+
+- Enterprise APIs and SDKs
+- Platform integrations
+- Data flows
+- System architecture discussions
+- Enterprise workflows
+- Customer implementation
+- Technical discovery
+- Product evolution
+
+Rather than writing production software every day, he helps shape how software should behave and how customers successfully adopt it.
+
+---
+
+# Technical Competencies
+
+## Enterprise Platforms
+
+Experienced working with large enterprise software products that integrate with multiple internal and external systems.
+
+Focus areas include:
+
+- platform enablement
+- interoperability
+- scalability
+- implementation strategy
+
+---
+
+## APIs & SDKs
+
+Deep experience working with enterprise APIs and native SDKs.
+
+Comfortable discussing:
+
+- API capabilities
+- integration patterns
+- backward compatibility
+- customer implementation
+- performance considerations
+- documentation
+- sample implementations
+
+---
+
+## Architecture Discussions
+
+Regularly collaborates with engineering teams on:
+
+- system design
+- technical feasibility
+- integration approaches
+- cloud considerations
+- latency investigations
+- workflow optimization
+
+The objective is not to dictate implementation but to ensure technical decisions align with customer needs and product goals.
+
+---
+
+## Data & Diagnostics
+
+Comfortable investigating:
+
+- logs
+- datasets
+- workflow failures
+- performance bottlenecks
+- processing latency
+- customer implementation issues
+
+Research and evidence form the basis of technical recommendations.
+
+---
+
+## Prototyping
+
+Ajmal frequently builds:
+
+- SDK examples
+- proof-of-concepts
+- workflow diagrams
+- technical specifications
+- AI-generated prototypes
+
+Rapid prototyping is used to validate ideas before committing engineering effort.
+
+---
+
+# Working With Engineering
+
+Ajmal values engineers as partners.
+
+His role is to:
+
+- provide customer context
+- clarify business objectives
+- translate requirements
+- reduce ambiguity
+- prototype ideas
+- validate solutions
+
+This creates faster and better engineering outcomes.
+
+---
+
+# Growth Areas
+
+Ajmal continues to deepen his knowledge in:
+
+- modern cloud architectures
+- AI-assisted software development
+- enterprise AI products
+- distributed systems
+- software architecture patterns
+
+Learning is viewed as a continuous investment.
+
+---
+
+# Guidance for Cursor
+
+Do not portray Ajmal as a software engineer.
+
+Do not portray him as non-technical.
+
+Instead position him as a technically credible enterprise product strategist who understands software deeply enough to influence architecture discussions, guide implementation strategy and bridge engineering with customer needs.

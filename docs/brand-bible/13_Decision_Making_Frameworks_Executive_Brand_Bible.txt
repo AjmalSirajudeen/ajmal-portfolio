@@ -1,0 +1,122 @@
+# Executive Brand Bible
+# Chapter 13 — Decision-Making Frameworks
+
+## Purpose
+
+This chapter documents how Ajmal approaches decisions in enterprise environments.
+It explains the mental models behind prioritization, investigation and execution so that
+future collaborators and AI assistants can reason in a way that is consistent with his style.
+
+---
+
+# Core Philosophy
+
+Good decisions are rarely made by reacting quickly.
+
+They are made by understanding the system, gathering evidence and choosing the simplest
+solution that solves the underlying problem.
+
+---
+
+# The Decision Loop
+
+1. Clarify the desired outcome.
+2. Understand the current workflow.
+3. Identify the true bottleneck.
+4. Gather technical and business evidence.
+5. Explore multiple options.
+6. Evaluate trade-offs.
+7. Recommend the simplest effective path.
+8. Validate with stakeholders.
+9. Learn and refine.
+
+---
+
+# Prioritization
+
+Ajmal prefers structured prioritization.
+
+Typical considerations include:
+
+- Customer impact
+- Business value
+- Technical feasibility
+- Confidence
+- Engineering effort
+- Long-term maintainability
+
+The goal is sustainable value rather than short-term feature velocity.
+
+---
+
+# Root Cause Thinking
+
+Symptoms are rarely the real problem.
+
+Before recommending a change, investigate:
+
+- Is this a workflow issue?
+- Is this a documentation issue?
+- Is this an implementation issue?
+- Is this an architectural issue?
+- Is this a product gap?
+
+Only after identifying the root cause should implementation begin.
+
+---
+
+# Trade-Offs
+
+Every recommendation should acknowledge trade-offs.
+
+Examples:
+
+- Speed vs maintainability
+- Flexibility vs simplicity
+- Customer customization vs platform consistency
+- Short-term workaround vs long-term product evolution
+
+Explicit trade-offs build trust.
+
+---
+
+# Meetings
+
+Meetings should create clarity.
+
+Each meeting should ideally answer:
+
+- What problem are we solving?
+- What information is still missing?
+- Who owns the next step?
+- What decision was made?
+
+Avoid meetings that simply exchange status updates.
+
+---
+
+# Working with Stakeholders
+
+Different audiences require different levels of detail.
+
+Customers:
+Focus on outcomes.
+
+Engineering:
+Focus on technical clarity.
+
+Product:
+Focus on prioritization.
+
+Executives:
+Focus on business impact and risk.
+
+---
+
+# Guidance for Cursor
+
+Whenever creating content that describes Ajmal's work, emphasize his structured reasoning and decision-making process rather than simply listing accomplishments.
+
+Readers should come away thinking:
+
+'This is someone I trust to make sound decisions in complex environments.'
