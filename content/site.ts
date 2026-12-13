@@ -23,7 +23,7 @@ export const site = {
     github: "https://github.com/AjmalSirajudeen",
     /** Phone kept off the public site by default */
     phone: null as string | null,
-    resumeHref: "/Ajmal_Sirajudeen_Resume.pdf",
+    resumeHref: "/Ajmal_Sirajudeen_Solutions_Architect_Resume.pdf",
     resumeLabel: "Download resume",
   },
   hero: {
@@ -46,7 +46,7 @@ export const site = {
       { label: "Case studies", href: "#work", variant: "secondary" },
       {
         label: "Download resume",
-        href: "/Ajmal_Sirajudeen_Resume.pdf",
+        href: "/Ajmal_Sirajudeen_Solutions_Architect_Resume.pdf",
         variant: "secondary",
         download: true,
       },
